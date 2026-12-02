@@ -3,7 +3,7 @@ const test = require('node:test');
 const { createNajaEnvironment } = require('./helpers');
 
 test('restores and persists state on desktop, but not on mobile', (t) => {
-	const { window } = createNajaEnvironment(t, 'SidebarExtension.js', `
+	const { window } = createNajaEnvironment(t, 'sidebar.js', `
 		<body class="sidebar-persist sidebar-open">
 			<button data-lte-toggle="sidebar"></button>
 		</body>

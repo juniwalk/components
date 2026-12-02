@@ -3,7 +3,7 @@ const test = require('node:test');
 const { createNajaEnvironment, dispatch } = require('./helpers');
 
 test('toggles visibility and keeps the input value', (t) => {
-	const { window, naja } = createNajaEnvironment(t, 'SearchExtension.js', `
+	const { window, naja } = createNajaEnvironment(t, 'search.js', `
 		<button data-lte-toggle="search"></button>
 		<form data-lte-search style="display:none"><input class="form-control" value="query"></form>
 	`, (window) => {
