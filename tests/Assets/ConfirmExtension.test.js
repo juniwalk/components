@@ -3,7 +3,7 @@ const test = require('node:test');
 const { createNajaEnvironment } = require('./helpers');
 
 test('prevents actions when confirmation is declined', (t) => {
-	const { window, naja } = createNajaEnvironment(t, 'naja.js/ConfirmExtension.js', `
+	const { window, naja } = createNajaEnvironment(t, 'ConfirmExtension.js', `
 		<a id="link" data-confirm="Continue?">Continue</a>
 		<button id="ajax" class="ajax" data-confirm="Continue?">Continue</button>
 	`);

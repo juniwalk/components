@@ -19,7 +19,7 @@ test('applies the stored theme and attaches controls to updated snippets', (t) =
 	let systemIsDark = false;
 	let mediaQueryChange;
 	const themeEvents = [];
-	const { window, naja, extensions } = createNajaEnvironment(t, 'naja.js/ThemeExtension.js', html, (window) => {
+	const { window, naja, extensions } = createNajaEnvironment(t, 'ThemeExtension.js', html, (window) => {
 		window.matchMedia = () => ({
 			get matches() { return systemIsDark; },
 			addEventListener: (type, listener) => {

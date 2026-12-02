@@ -3,7 +3,7 @@ const test = require('node:test');
 const { createNajaEnvironment, dispatch } = require('./helpers');
 
 test('copies the configured value or falls back to button text', (t) => {
-	const { window, naja } = createNajaEnvironment(t, 'naja.js/CopyExtension.js', `
+	const { window, naja } = createNajaEnvironment(t, 'CopyExtension.js', `
 		<button id="configured" data-copy="  copied value  ">ignored</button>
 		<button id="fallback" data-copy="   ">  button text  </button>
 	`);

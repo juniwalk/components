@@ -3,7 +3,7 @@ const test = require('node:test');
 const { createNajaEnvironment, dispatch } = require('./helpers');
 
 test('shows the overlay for actions and hides it on completion', async (t) => {
-	const { window, naja } = createNajaEnvironment(t, 'naja.js/OverlayExtension.js', `
+	const { window, naja } = createNajaEnvironment(t, 'OverlayExtension.js', `
 		<div class="wrapper">
 			<div class="overlay" style="display:none"></div>
 			<button data-overlay><span data-spin><i></i></span>Submit</button>
@@ -35,7 +35,7 @@ test('shows the overlay for actions and hides it on completion', async (t) => {
 });
 
 test('downloads fetched files using the response filename', async (t) => {
-	const { window } = createNajaEnvironment(t, 'naja.js/OverlayExtension.js', `
+	const { window } = createNajaEnvironment(t, 'OverlayExtension.js', `
 		<div class="wrapper">
 			<div class="overlay" style="display:none"></div>
 			<a href="/report" data-download-fetch data-overlay>
