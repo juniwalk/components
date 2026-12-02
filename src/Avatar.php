@@ -12,6 +12,11 @@ use Nette\Utils\Image;
 use Nette\Utils\ImageColor;
 use Nette\Utils\ImageType;
 
+use function mb_substr;
+use function preg_replace;
+use function sha1;
+use function substr;
+
 class Avatar
 {
 	private Image $image;

@@ -12,6 +12,12 @@ use JuniWalk\Utils\Enums\Color;
 use JuniWalk\Utils\Html;
 use Nette\Localization\Translator;
 
+use function array_keys;
+use function implode;
+use function is_array;
+use function is_null;
+use function str_contains;
+
 /**
  * @phpstan-require-implements Component
  */

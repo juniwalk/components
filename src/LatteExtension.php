@@ -30,6 +30,11 @@ use Stringable;
 use UnexpectedValueException;
 use ValueError;
 
+use function class_exists;
+use function implode;
+use function str_replace;
+use function trigger_error;
+
 class LatteExtension extends Extension
 {
 	protected const LinkPattern = '/\[(?<label>.+)\]\((?<value>.+)\)/iU';

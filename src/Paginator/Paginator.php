@@ -20,6 +20,11 @@ use Nette\Utils\Paginator as NettePages;
 use Nette\Localization\Translator;
 use Traversable;
 
+use function array_merge;
+use function floor;
+use function min;
+use function range;
+
 /**
  * @implements IteratorAggregate<int, mixed>
  * @method void onChange(int $page, int $perPage)

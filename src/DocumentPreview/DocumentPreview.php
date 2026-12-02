@@ -28,6 +28,8 @@ use Nette\Security\IIdentity as Identity;
 use Tracy\Debugger;
 use Throwable;
 
+use function defined;
+
 /**
  * @phpstan-import-type LinkArgs from LinkProvider
  */

@@ -19,6 +19,11 @@ use Nette\ComponentModel\IComponent;
 use Nette\InvalidStateException;
 use Stringable;
 
+use function array_keys;
+use function implode;
+use function is_array;
+use function str_contains;
+
 class Dropdown extends UIControl implements Action, Component
 {
 	use Actions, Control;
